@@ -1,8 +1,8 @@
 # River Chill Privacy Policy
 
-最終更新日: 2026-09-26
+最終更新日: 2026-12-02
 
-River ChillはWindows向けのローカルデスクトップアプリです。この文書は1.0.0-rc.2の実装を対象とします。公開・サポート担当はGitHubユーザー amqevi です。
+River ChillはWindows向けのローカルデスクトップアプリです。この文書はアプリ 1.0.0-rc.5（Microsoft Store版MSIX 1.0.4.0）の実装を対象とします。対象版は2026-10-02の実Store版受け入れ記録に基づきます。2026-12-02時点の配信最新版は未確認です。公開・サポート担当はGitHubユーザー amqevi です。
 
 ## ローカルで扱う情報
 
